@@ -1,0 +1,13 @@
+# Unpinned; derived from the imports in app.py, VIDEO.py and LIVE.py
+Flask
+PyPDF2
+python-docx
+SpeechRecognition
+googletrans
+gTTS
+pygame
+mutagen
+google-generativeai
+numpy
+opencv-python
+imutils
